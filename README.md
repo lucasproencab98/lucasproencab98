@@ -1,127 +1,89 @@
-# 👨‍💻 Lucas Proença
+# Olá, eu sou Lucas Proença Batista! 👋
 
-# Olá 👋
+**Graduando em Análise e Desenvolvimento de Sistemas | Técnico em Informática | Tecnologia da Informação**
+
+📍 Sorocaba – SP, Brasil
 
 ## Sobre mim
 
-Sou profissional de Tecnologia da Informação, formado como Técnico em Informática pelo SENAC e atualmente graduando em Análise e Desenvolvimento de Sistemas pela FACENS.
+Sou técnico em Informática pelo SENAC e graduando em Análise e Desenvolvimento de Sistemas pela FACENS.
 
-Possuo experiência em suporte técnico, infraestrutura de TI, manutenção de computadores, redes, atendimento a usuários e resolução de problemas em ambientes corporativos.
+Possuo experiência em suporte técnico, manutenção de computadores, infraestrutura de TI, atendimento ao usuário e liderança de equipes em ambientes de alta responsabilidade.
 
-Além da área de suporte, venho desenvolvendo projetos de software e aplicações web, buscando evoluir constantemente em programação, desenvolvimento de sistemas e novas tecnologias.
+Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de software, programação orientada a objetos e bancos de dados relacionais, desenvolvendo projetos acadêmicos e pessoais para aprimorar minhas habilidades técnicas.
 
-Tenho interesse em:
-- Desenvolvimento de Software
-- Infraestrutura de TI
-- Automação de processos
-- Desenvolvimento Web
-- Banco de Dados
-- Soluções tecnológicas para problemas reais
+Busco oportunidades na área de Tecnologia da Informação, com interesse em suporte, infraestrutura e desenvolvimento de sistemas.
 
----
+## 🎓 Formação acadêmica
 
-## 🛠️ Tecnologias e conhecimentos
+- **Análise e Desenvolvimento de Sistemas — FACENS**  
+  2026 – 2028 | Em andamento
+- **Técnico em Informática — SENAC**  
+  Concluído em 2015
 
-### Desenvolvimento
-- Java
-- C#
+## 💻 Tecnologias e conhecimentos
+
+### Programação e banco de dados
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+- Lógica de programação
+- Programação orientada a objetos
+- Desenvolvimento de aplicações desktop
+- Modelagem de bancos de dados
 - SQL
+- Arquitetura MVC
 
+### Ferramentas e infraestrutura
 
-### Infraestrutura e Suporte
-- Windows 10/11
-- Manutenção de computadores
-- Instalação e configuração de sistemas
-- Redes TCP/IP
-- Cabeamento estruturado
-- Configuração de periféricos
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
+
+- Suporte técnico e Help Desk
+- Manutenção preventiva e corretiva de computadores
+- Redes de computadores e fundamentos TCP/IP
+- Instalação e configuração de sistemas operacionais
 - Troubleshooting de hardware e software
-- Suporte remoto (AnyDesk)
+- Suporte remoto com AnyDesk e TeamViewer
 
-### Ferramentas
-- Git
-- GitHub
-- Figma
-- Vercel
-- Microsoft Office
+## 🚀 Projetos
 
----
+### Feirão Veicular
 
-# 🚀 Projetos
+Sistema desktop desenvolvido na disciplina de Programação Orientada a Objetos da graduação em Análise e Desenvolvimento de Sistemas.
 
-## Sistema de Vendas em C
+O sistema permite o gerenciamento de clientes e veículos, incluindo a busca de veículos compatíveis com as preferências de cada cliente.
 
-Sistema desenvolvido em linguagem C com foco em lógica de programação e estruturação de software.
+**Tecnologias:** Java, Swing, MVC e serialização de objetos.
 
-Funcionalidades:
-- Cadastro de produtos
-- Registro de vendas
-- Geração de recibos
-- Manipulação de dados
-- Organização de informações
+## 📚 Cursos e certificações
 
-Tecnologias:
-- Linguagem C
+- Técnico em Informática — SENAC
+- Desenvolvedor de Sistemas — SENAC
+- Webdesigner — SENAC
+- Assistente de Operação de Redes de Computadores — SENAC
+- Assistente de Suporte e Manutenção de Computadores — SENAC
 
----
+## 🤝 Competências profissionais
 
-## Projetos Web
+- Liderança e gestão de equipes
+- Resolução de problemas
+- Comunicação e atendimento ao usuário
+- Organização de processos
+- Disciplina e responsabilidade
+- Trabalho em equipe
 
-Desenvolvimento de aplicações e sites utilizando tecnologias web, com foco em:
+## 📫 Contato
 
-- Estruturação de páginas
-- Design responsivo
-- Experiência do usuário
-- Organização visual
-- Publicação de projetos online
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasproencabatista)
 
-Projetos desenvolvidos:
-
-🔹 Proantech Informática  
-Website institucional desenvolvido para apresentação de serviços de tecnologia.
-
-🔹 Kramer Parfum  
-E-commerce de perfumes com interface moderna, catálogo de produtos e integração para atendimento via WhatsApp.
+[![Outlook](https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:lucas.proencabatista@outlook.com)
 
 ---
 
-# 🎓 Formação
-
-**Análise e Desenvolvimento de Sistemas**  
-FACENS — Em andamento
-
-**Técnico em Informática**  
-SENAC Sorocaba
-
-Cursos complementares:
-- Desenvolvedor de Sistemas
-- Webdesigner
-- Assistente de Operação de Redes de Computadores
-- Assistente de Suporte e Manutenção de Computadores
-
----
-
-# 📚 Atualmente estudando
-
-- Desenvolvimento de sistemas
-- Estrutura de dados
-- Banco de dados
-- Boas práticas de programação
-- Infraestrutura de TI
-- Novas tecnologias aplicadas à área de tecnologia
-
----
-
-# 📫 Contato
-
-LinkedIn:
-https://www.linkedin.com/in/lucasproencabatista
-
-GitHub:
-https://github.com/lucasproencab98
-
-
-⭐ Sempre em evolução | Disciplina e Honra
-
-
-
+Em constante aprendizado e evolução profissional na área de Tecnologia da Informação.
